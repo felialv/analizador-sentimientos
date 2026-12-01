@@ -3,10 +3,10 @@ import joblib
 import re
 
 # Configuración de la página
-st.set_page_config(page_title="Analizador de Sentimientos NLP", page_icon="💬")
+st.set_page_config(page_title="Analizador de Sentimientos NLP- felipe alvarado")
 
-st.title("💬 Analizador de Sentimientos de Reseñas")
-st.write("Escribe o pega una reseña en inglés (ej. de un producto) para predecir su sentimiento.")
+st.title(" Analizador de Sentimientos de Reseñas")
+st.write("Escribe o pega una reseña en inglés para predecir su sentimiento")
 
 # Cargar el modelo entrenado
 @st.cache_resource
@@ -28,7 +28,7 @@ resena = st.text_area("Ingresa tu reseña aquí:", height=150, placeholder="Ejem
 
 if st.button("Analizar Sentimiento"):
     if resena.strip() == "":
-        st.warning("Por favor, escribe una reseña antes de analizar.")
+        st.warning("Por favor, escribe una reseña antes de analizar")
     else:
         texto_limpio = limpiar_texto(resena)
         prediccion = modelo.predict([texto_limpio])[0]
