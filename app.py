@@ -3,9 +3,9 @@ import joblib
 import re
 
 # Configuración de la página
-st.set_page_config(page_title="Analizador de Sentimientos NLP- felipe alvarado")
+st.set_page_config(page_title="Analizador de Sentimientos NLP")
 
-st.title(" Analizador de Sentimientos de Reseñas")
+st.title(" Analizador de Sentimientos de Reseñas- Felipe Alvarado")
 st.write("Escribe o pega una reseña en inglés para predecir su sentimiento")
 
 # Cargar el modelo entrenado
